@@ -4,8 +4,8 @@
   "version": 1,
   "region": "West Midlands",
   "dno": "E",
-  "updated": "2026-12-05T03:48:16.058Z",
-  "horizonHalfHours": 39,
+  "updated": "2026-12-05T13:14:17.900Z",
+  "horizonHalfHours": 20,
   "units": {
    "price": "p/kWh inc. VAT (Octopus Agile)",
    "carbon": "gCO2/kWh (forecast)",
@@ -18,373 +18,221 @@
   "licence": "Free for personal & non-commercial use with attribution. Commercial use requires a licence — see https://kennethmacfadyen-globemaker.github.io/wattwindow/#pricing"
  },
  "current": {
-  "from": "2026-12-05T03:30Z",
-  "to": "2026-12-05T04:00Z",
-  "price": 29.75,
-  "carbon": 169,
-  "score": 84,
+  "from": "2026-12-05T13:00Z",
+  "to": "2026-12-05T13:30Z",
+  "price": 41.92,
+  "carbon": 217,
+  "score": 83,
   "label": "excellent",
-  "renewablesPct": 43,
+  "renewablesPct": 30,
   "mix": {
-   "biomass": 0,
+   "biomass": 1.4,
    "coal": 0,
-   "imports": 0.2,
-   "gas": 42.6,
-   "nuclear": 14.5,
+   "imports": 1.1,
+   "gas": 54.7,
+   "nuclear": 13,
    "other": 0,
    "hydro": 0,
-   "solar": 0,
-   "wind": 42.8
+   "solar": 7.1,
+   "wind": 22.7
   }
  },
  "windows": {
   "1h": {
    "best": {
-    "from": "2026-12-05T03:30Z",
-    "to": "2026-12-05T04:30Z",
-    "avgPrice": 29.91,
-    "avgCarbon": 168,
-    "score": 84,
-    "savingsVsAvgPct": 30
+    "from": "2026-12-05T22:00Z",
+    "to": "2026-12-05T23:00Z",
+    "avgPrice": 36.96,
+    "avgCarbon": 210,
+    "score": 98,
+    "savingsVsAvgPct": 26
    },
    "cheapest": {
-    "from": "2026-12-05T03:30Z",
-    "to": "2026-12-05T04:30Z",
-    "avgPrice": 29.91,
-    "avgCarbon": 168,
-    "score": 84,
-    "savingsVsAvgPct": 30
+    "from": "2026-12-05T22:00Z",
+    "to": "2026-12-05T23:00Z",
+    "avgPrice": 36.96,
+    "avgCarbon": 210,
+    "score": 98,
+    "savingsVsAvgPct": 26
    },
    "greenest": {
-    "from": "2026-12-05T13:30Z",
-    "to": "2026-12-05T14:30Z",
-    "avgPrice": 44.64,
-    "avgCarbon": 131,
-    "score": 58,
-    "savingsVsAvgPct": -4
+    "from": "2026-12-05T22:00Z",
+    "to": "2026-12-05T23:00Z",
+    "avgPrice": 36.96,
+    "avgCarbon": 210,
+    "score": 98,
+    "savingsVsAvgPct": 26
    }
   },
   "2h": {
    "best": {
-    "from": "2026-12-05T04:00Z",
-    "to": "2026-12-05T06:00Z",
-    "avgPrice": 29.95,
-    "avgCarbon": 169,
-    "score": 82,
-    "savingsVsAvgPct": 30
+    "from": "2026-12-05T21:00Z",
+    "to": "2026-12-05T23:00Z",
+    "avgPrice": 38.25,
+    "avgCarbon": 223,
+    "score": 89,
+    "savingsVsAvgPct": 23
    },
    "cheapest": {
-    "from": "2026-12-05T04:00Z",
-    "to": "2026-12-05T06:00Z",
-    "avgPrice": 29.95,
-    "avgCarbon": 169,
-    "score": 82,
-    "savingsVsAvgPct": 30
+    "from": "2026-12-05T21:00Z",
+    "to": "2026-12-05T23:00Z",
+    "avgPrice": 38.25,
+    "avgCarbon": 223,
+    "score": 89,
+    "savingsVsAvgPct": 23
    },
    "greenest": {
-    "from": "2026-12-05T13:00Z",
-    "to": "2026-12-05T15:00Z",
-    "avgPrice": 44.76,
-    "avgCarbon": 136,
-    "score": 58,
-    "savingsVsAvgPct": -4
+    "from": "2026-12-05T21:00Z",
+    "to": "2026-12-05T23:00Z",
+    "avgPrice": 38.25,
+    "avgCarbon": 223,
+    "score": 89,
+    "savingsVsAvgPct": 23
    }
   },
   "3h": {
    "best": {
-    "from": "2026-12-05T03:30Z",
-    "to": "2026-12-05T06:30Z",
-    "avgPrice": 30.04,
-    "avgCarbon": 169,
-    "score": 81,
-    "savingsVsAvgPct": 30
+    "from": "2026-12-05T20:00Z",
+    "to": "2026-12-05T23:00Z",
+    "avgPrice": 40.14,
+    "avgCarbon": 229,
+    "score": 79,
+    "savingsVsAvgPct": 20
    },
    "cheapest": {
-    "from": "2026-12-05T03:30Z",
-    "to": "2026-12-05T06:30Z",
-    "avgPrice": 30.04,
-    "avgCarbon": 169,
-    "score": 81,
-    "savingsVsAvgPct": 30
+    "from": "2026-12-05T20:00Z",
+    "to": "2026-12-05T23:00Z",
+    "avgPrice": 40.14,
+    "avgCarbon": 229,
+    "score": 79,
+    "savingsVsAvgPct": 20
    },
    "greenest": {
-    "from": "2026-12-05T12:30Z",
-    "to": "2026-12-05T15:30Z",
-    "avgPrice": 44.73,
-    "avgCarbon": 141,
-    "score": 57,
-    "savingsVsAvgPct": -4
+    "from": "2026-12-05T20:00Z",
+    "to": "2026-12-05T23:00Z",
+    "avgPrice": 40.14,
+    "avgCarbon": 229,
+    "score": 79,
+    "savingsVsAvgPct": 20
    }
   },
   "4h": {
    "best": {
-    "from": "2026-12-05T03:30Z",
-    "to": "2026-12-05T07:30Z",
-    "avgPrice": 30.27,
-    "avgCarbon": 167,
-    "score": 81,
-    "savingsVsAvgPct": 29
+    "from": "2026-12-05T19:00Z",
+    "to": "2026-12-05T23:00Z",
+    "avgPrice": 42.37,
+    "avgCarbon": 234,
+    "score": 67,
+    "savingsVsAvgPct": 15
    },
    "cheapest": {
-    "from": "2026-12-05T03:30Z",
-    "to": "2026-12-05T07:30Z",
-    "avgPrice": 30.27,
-    "avgCarbon": 167,
-    "score": 81,
-    "savingsVsAvgPct": 29
+    "from": "2026-12-05T19:00Z",
+    "to": "2026-12-05T23:00Z",
+    "avgPrice": 42.37,
+    "avgCarbon": 234,
+    "score": 67,
+    "savingsVsAvgPct": 15
    },
    "greenest": {
-    "from": "2026-12-05T12:00Z",
-    "to": "2026-12-05T16:00Z",
-    "avgPrice": 44.98,
-    "avgCarbon": 146,
-    "score": 55,
-    "savingsVsAvgPct": -5
+    "from": "2026-12-05T13:00Z",
+    "to": "2026-12-05T17:00Z",
+    "avgPrice": 50.73,
+    "avgCarbon": 233,
+    "score": 52,
+    "savingsVsAvgPct": -1
    }
   },
   "6h": {
    "best": {
-    "from": "2026-12-05T03:30Z",
-    "to": "2026-12-05T09:30Z",
-    "avgPrice": 32.58,
-    "avgCarbon": 173,
-    "score": 72,
-    "savingsVsAvgPct": 24
+    "from": "2026-12-05T17:00Z",
+    "to": "2026-12-05T23:00Z",
+    "avgPrice": 49.49,
+    "avgCarbon": 239,
+    "score": 49,
+    "savingsVsAvgPct": 1
    },
    "cheapest": {
-    "from": "2026-12-05T03:30Z",
-    "to": "2026-12-05T09:30Z",
-    "avgPrice": 32.58,
-    "avgCarbon": 173,
-    "score": 72,
-    "savingsVsAvgPct": 24
+    "from": "2026-12-05T17:00Z",
+    "to": "2026-12-05T23:00Z",
+    "avgPrice": 49.49,
+    "avgCarbon": 239,
+    "score": 49,
+    "savingsVsAvgPct": 1
    },
    "greenest": {
-    "from": "2026-12-05T11:00Z",
-    "to": "2026-12-05T17:00Z",
-    "avgPrice": 47.35,
-    "avgCarbon": 153,
-    "score": 52,
+    "from": "2026-12-05T13:00Z",
+    "to": "2026-12-05T19:00Z",
+    "avgPrice": 55.06,
+    "avgCarbon": 238,
+    "score": 40,
     "savingsVsAvgPct": -10
    }
   },
   "8h": {
    "best": {
-    "from": "2026-12-05T03:30Z",
-    "to": "2026-12-05T11:30Z",
-    "avgPrice": 34.4,
-    "avgCarbon": 174,
-    "score": 67,
-    "savingsVsAvgPct": 20
+    "from": "2026-12-05T15:00Z",
+    "to": "2026-12-05T23:00Z",
+    "avgPrice": 51.29,
+    "avgCarbon": 239,
+    "score": 45,
+    "savingsVsAvgPct": -3
    },
    "cheapest": {
-    "from": "2026-12-05T03:30Z",
-    "to": "2026-12-05T11:30Z",
-    "avgPrice": 34.4,
-    "avgCarbon": 174,
-    "score": 67,
-    "savingsVsAvgPct": 20
+    "from": "2026-12-05T15:00Z",
+    "to": "2026-12-05T23:00Z",
+    "avgPrice": 51.29,
+    "avgCarbon": 239,
+    "score": 45,
+    "savingsVsAvgPct": -3
    },
    "greenest": {
-    "from": "2026-12-05T09:30Z",
-    "to": "2026-12-05T17:30Z",
-    "avgPrice": 47.02,
-    "avgCarbon": 160,
-    "score": 50,
-    "savingsVsAvgPct": -10
+    "from": "2026-12-05T15:00Z",
+    "to": "2026-12-05T23:00Z",
+    "avgPrice": 51.29,
+    "avgCarbon": 239,
+    "score": 45,
+    "savingsVsAvgPct": -3
    }
   }
  },
  "series": [
   {
-   "from": "2026-12-05T03:30Z",
-   "to": "2026-12-05T04:00Z",
-   "price": 29.75,
-   "carbon": 169,
-   "score": 84,
-   "label": "excellent"
-  },
-  {
-   "from": "2026-12-05T04:00Z",
-   "to": "2026-12-05T04:30Z",
-   "price": 30.06,
-   "carbon": 166,
-   "score": 84,
-   "label": "excellent"
-  },
-  {
-   "from": "2026-12-05T04:30Z",
-   "to": "2026-12-05T05:00Z",
-   "price": 29.75,
-   "carbon": 174,
-   "score": 78,
-   "label": "excellent"
-  },
-  {
-   "from": "2026-12-05T05:00Z",
-   "to": "2026-12-05T05:30Z",
-   "price": 30.26,
-   "carbon": 167,
-   "score": 81,
-   "label": "excellent"
-  },
-  {
-   "from": "2026-12-05T05:30Z",
-   "to": "2026-12-05T06:00Z",
-   "price": 29.74,
-   "carbon": 169,
-   "score": 85,
-   "label": "excellent"
-  },
-  {
-   "from": "2026-12-05T06:00Z",
-   "to": "2026-12-05T06:30Z",
-   "price": 30.66,
-   "carbon": 169,
-   "score": 76,
-   "label": "excellent"
-  },
-  {
-   "from": "2026-12-05T06:30Z",
-   "to": "2026-12-05T07:00Z",
-   "price": 31.38,
-   "carbon": 156,
-   "score": 83,
-   "label": "excellent"
-  },
-  {
-   "from": "2026-12-05T07:00Z",
-   "to": "2026-12-05T07:30Z",
-   "price": 30.56,
-   "carbon": 169,
-   "score": 77,
-   "label": "excellent"
-  },
-  {
-   "from": "2026-12-05T07:30Z",
-   "to": "2026-12-05T08:00Z",
-   "price": 33.36,
-   "carbon": 186,
-   "score": 60,
-   "label": "good"
-  },
-  {
-   "from": "2026-12-05T08:00Z",
-   "to": "2026-12-05T08:30Z",
-   "price": 36.77,
-   "carbon": 189,
-   "score": 56,
-   "label": "good"
-  },
-  {
-   "from": "2026-12-05T08:30Z",
-   "to": "2026-12-05T09:00Z",
-   "price": 39.75,
-   "carbon": 181,
-   "score": 49,
-   "label": "fair"
-  },
-  {
-   "from": "2026-12-05T09:00Z",
-   "to": "2026-12-05T09:30Z",
-   "price": 38.91,
-   "carbon": 181,
-   "score": 55,
-   "label": "good"
-  },
-  {
-   "from": "2026-12-05T09:30Z",
-   "to": "2026-12-05T10:00Z",
-   "price": 41.06,
-   "carbon": 181,
-   "score": 43,
-   "label": "fair"
-  },
-  {
-   "from": "2026-12-05T10:00Z",
-   "to": "2026-12-05T10:30Z",
-   "price": 39.07,
-   "carbon": 179,
-   "score": 56,
-   "label": "good"
-  },
-  {
-   "from": "2026-12-05T10:30Z",
-   "to": "2026-12-05T11:00Z",
-   "price": 39.6,
-   "carbon": 179,
-   "score": 54,
-   "label": "fair"
-  },
-  {
-   "from": "2026-12-05T11:00Z",
-   "to": "2026-12-05T11:30Z",
-   "price": 39.67,
-   "carbon": 171,
-   "score": 56,
-   "label": "good"
-  },
-  {
-   "from": "2026-12-05T11:30Z",
-   "to": "2026-12-05T12:00Z",
-   "price": 40.7,
-   "carbon": 165,
-   "score": 61,
-   "label": "good"
-  },
-  {
-   "from": "2026-12-05T12:00Z",
-   "to": "2026-12-05T12:30Z",
-   "price": 40.73,
-   "carbon": 159,
-   "score": 61,
-   "label": "good"
-  },
-  {
-   "from": "2026-12-05T12:30Z",
-   "to": "2026-12-05T13:00Z",
-   "price": 41.21,
-   "carbon": 151,
-   "score": 61,
-   "label": "good"
-  },
-  {
    "from": "2026-12-05T13:00Z",
    "to": "2026-12-05T13:30Z",
    "price": 41.92,
-   "carbon": 142,
-   "score": 62,
-   "label": "good"
+   "carbon": 217,
+   "score": 83,
+   "label": "excellent"
   },
   {
    "from": "2026-12-05T13:30Z",
    "to": "2026-12-05T14:00Z",
    "price": 42.96,
-   "carbon": 133,
-   "score": 59,
-   "label": "good"
+   "carbon": 219,
+   "score": 75,
+   "label": "excellent"
   },
   {
    "from": "2026-12-05T14:00Z",
    "to": "2026-12-05T14:30Z",
    "price": 46.32,
-   "carbon": 128,
-   "score": 57,
+   "carbon": 228,
+   "score": 66,
    "label": "good"
   },
   {
    "from": "2026-12-05T14:30Z",
    "to": "2026-12-05T15:00Z",
    "price": 47.84,
-   "carbon": 142,
-   "score": 54,
-   "label": "fair"
+   "carbon": 237,
+   "score": 59,
+   "label": "good"
   },
   {
    "from": "2026-12-05T15:00Z",
    "to": "2026-12-05T15:30Z",
    "price": 48.1,
-   "carbon": 151,
+   "carbon": 239,
    "score": 48,
    "label": "fair"
   },
@@ -392,121 +240,121 @@
    "from": "2026-12-05T15:30Z",
    "to": "2026-12-05T16:00Z",
    "price": 50.78,
-   "carbon": 162,
-   "score": 41,
+   "carbon": 240,
+   "score": 38,
    "label": "fair"
   },
   {
    "from": "2026-12-05T16:00Z",
    "to": "2026-12-05T16:30Z",
    "price": 62.58,
-   "carbon": 165,
-   "score": 38,
-   "label": "fair"
+   "carbon": 241,
+   "score": 33,
+   "label": "poor"
   },
   {
    "from": "2026-12-05T16:30Z",
    "to": "2026-12-05T17:00Z",
    "price": 65.35,
-   "carbon": 168,
-   "score": 26,
+   "carbon": 241,
+   "score": 17,
    "label": "poor"
   },
   {
    "from": "2026-12-05T17:00Z",
    "to": "2026-12-05T17:30Z",
    "price": 64.42,
-   "carbon": 176,
-   "score": 21,
+   "carbon": 245,
+   "score": 14,
    "label": "poor"
   },
   {
    "from": "2026-12-05T17:30Z",
    "to": "2026-12-05T18:00Z",
    "price": 64.2,
-   "carbon": 189,
-   "score": 15,
+   "carbon": 250,
+   "score": 8,
    "label": "poor"
   },
   {
    "from": "2026-12-05T18:00Z",
    "to": "2026-12-05T18:30Z",
    "price": 63.61,
-   "carbon": 193,
-   "score": 14,
+   "carbon": 249,
+   "score": 16,
    "label": "poor"
   },
   {
    "from": "2026-12-05T18:30Z",
    "to": "2026-12-05T19:00Z",
    "price": 62.7,
-   "carbon": 199,
-   "score": 15,
+   "carbon": 249,
+   "score": 19,
    "label": "poor"
   },
   {
    "from": "2026-12-05T19:00Z",
    "to": "2026-12-05T19:30Z",
    "price": 50.09,
-   "carbon": 205,
-   "score": 14,
+   "carbon": 250,
+   "score": 24,
    "label": "poor"
   },
   {
    "from": "2026-12-05T19:30Z",
    "to": "2026-12-05T20:00Z",
    "price": 48.04,
-   "carbon": 208,
-   "score": 15,
-   "label": "poor"
+   "carbon": 246,
+   "score": 37,
+   "label": "fair"
   },
   {
    "from": "2026-12-05T20:00Z",
    "to": "2026-12-05T20:30Z",
    "price": 45.86,
-   "carbon": 209,
-   "score": 19,
-   "label": "poor"
+   "carbon": 244,
+   "score": 51,
+   "label": "fair"
   },
   {
    "from": "2026-12-05T20:30Z",
    "to": "2026-12-05T21:00Z",
    "price": 41.96,
-   "carbon": 202,
-   "score": 28,
-   "label": "poor"
+   "carbon": 239,
+   "score": 67,
+   "label": "good"
   },
   {
    "from": "2026-12-05T21:00Z",
    "to": "2026-12-05T21:30Z",
    "price": 40.67,
-   "carbon": 201,
-   "score": 39,
-   "label": "fair"
+   "carbon": 238,
+   "score": 76,
+   "label": "excellent"
   },
   {
    "from": "2026-12-05T21:30Z",
    "to": "2026-12-05T22:00Z",
    "price": 38.42,
-   "carbon": 204,
-   "score": 45,
-   "label": "fair"
+   "carbon": 236,
+   "score": 83,
+   "label": "excellent"
   },
   {
    "from": "2026-12-05T22:00Z",
    "to": "2026-12-05T22:30Z",
    "price": 37.58,
-   "carbon": 203,
-   "score": 48,
-   "label": "fair"
+   "carbon": 216,
+   "score": 95,
+   "label": "excellent"
   },
   {
    "from": "2026-12-05T22:30Z",
    "to": "2026-12-05T23:00Z",
    "price": 36.34,
-   "carbon": 207,
-   "score": 48,
-   "label": "fair"
+   "carbon": 203,
+   "score": 100,
+   "label": "excellent"
   }
  ]
 }
